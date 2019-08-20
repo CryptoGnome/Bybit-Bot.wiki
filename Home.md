@@ -1,7 +1,7 @@
-Welcome to the Bybit-Bot wiki!
+***Welcome to the Bybit-Bot wiki!***
 
 
 
-To learn more visit the WIKI here:
+_To learn more visit the WIKI here:_
 
 https://github.com/CryptoGnome/Bybit-Bot/wiki
