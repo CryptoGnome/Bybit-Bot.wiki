@@ -18,8 +18,4 @@ Use the Included .bat file named _**Start Bot**_ to start the bot.
 If you need to kill the bot use the Included .bat file named _**Stop Bot**_
 
 
----------------
-### Improve Uptime:
-
-Use Task Scheduler to run the included **UpdatePM2** file every 30 mins to make sure bot is running correctly & hard clear the memory.
 
