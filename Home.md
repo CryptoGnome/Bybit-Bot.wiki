@@ -2,6 +2,5 @@
 
 
 
-_To learn more visit the WIKI here:_
+_Installation Guide is on the right:_
 
-https://github.com/CryptoGnome/Bybit-Bot/wiki
