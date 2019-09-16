@@ -17,7 +17,9 @@ Open CMD promopt then run these in the command line:
 
 **Edit The Files:**
 
-Edit the settings.py file, enter your Auth key & Bybit & Bitmex keys here.
+Enter API Keys for ALL exchanges (Orders are only placed on Deribit - Bitmex is READ ONLY) We use Bitmex for liquidations, Deribit for price calculation(Bybit does not have tick data), and Bybit to place orders.
+
+MAIN SETTINGS: All of these settings effect the core strategy of the bot and there are descriptions next to them in the settings file.
 
 ------------------
 
