@@ -2,10 +2,22 @@
 
 https://nodejs.org/dist/v12.8.0/node-v12.8.0-x64.msi
 
+- Update NODE JS TO LATEST VERSION IN CMD PROMPT USING: **npm install -g npm**
+
 **Install PM2:**
 
 Run the included .bat file named  _**Install PM2**_ to install PM2 on your system, this handles crashes and restarts the bot if there are every fatal errors.
 
+**Update PM2:**
+
+Open CMD promopt then run these in the command line: 
+
+- npm install pm2 -g
+- pm2 update
+
+**Edit The Files:**
+
+Edit the settings.py file, enter your Auth key & Bybit & Bitmex keys here.
 
 ------------------
 
