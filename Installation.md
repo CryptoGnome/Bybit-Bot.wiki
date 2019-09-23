@@ -20,7 +20,6 @@ Open CMD promopt then run these in the command line:
 Enter API Keys for ALL exchanges.
 We use Bitmex for liquidations, and Bybit to place orders.
 
-MAIN SETTINGS: All of these settings effect the core strategy of the bot and there are descriptions next to them in the settings file.
 
 ------------------
 
