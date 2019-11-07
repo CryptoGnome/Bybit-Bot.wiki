@@ -1,12 +1,17 @@
 Common Errors:
 ---------------------------------------------------------------
-```
-INFO - 2019-08-13 18:03:20,105 - Failed to retrieve access token: {
-  "error": "invalid_grant",
-  "error_description": "Invalid JWT: Token must be a short-lived token (60 minutes) and in a reasonable timeframe. Check your iat and exp values and use a clock with skew to account for clock differences between systems."
-}
-```
+![](https://i.imgur.com/cpv7jpi.png)
+
+<br>
 
 **Time Clock Sync is OFF use this:**
+------------------
+Try Setting your timeclock on windows like this:
+
+![](https://i.imgur.com/Ss1xLhj.png)
+
+
+**If that does not work try using this tool:**
 
 http://www.timesynctool.com/
+
