@@ -4,6 +4,8 @@ Common Errors:
 
 <br>
 
+Please try remaking your API keys & make sure they are made correctly first!
+
 **Time Clock Sync is OFF use this:**
 ------------------
 Try Setting your timeclock on windows like this:
