@@ -1,3 +1,10 @@
+![](https://i.imgur.com/wcAgegT.jpg)
+<br>
+
+**Video Guide Here:**
+
+https://www.youtube.com/watch?v=QqkamoDe5sc
+
 **Install Node JS:**
 
 https://nodejs.org/dist/v12.8.0/node-v12.8.0-x64.msi
