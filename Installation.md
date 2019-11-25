@@ -5,6 +5,10 @@
 
 https://www.youtube.com/watch?v=QqkamoDe5sc
 
+**HIGHLY RECOMMENDED - GET VPS!** 
+
+https://github.com/CryptoGnome/Bybit-Bot/wiki/VPS
+
 **Install Node JS:**
 
 https://nodejs.org/dist/v12.8.0/node-v12.8.0-x64.msi
