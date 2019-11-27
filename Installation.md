@@ -1,6 +1,28 @@
 ![](https://i.imgur.com/wcAgegT.jpg)
 <br>
 
+*PLEASE NOTE THIS BOT IS FREE OF USE HOWEVER REQUIRES A AUTH KEY. YOU CAN OBTAIN THIS BY CREATING A NEW ACCOUNT TO USE WITH THIS BOT, WE CHECK BYBIT UID TO OUR AFFILATIE ACCOUNT TO AUTHORIZE THE USE.*
+
+**Grab the Latest Release here:**
+
+https://github.com/CryptoGnome/Bybit-Bot/releases
+
+**Licence Keys:**
+
+Please use this link to register for a new account following the rest of the instruction below, it helps us to develop and support the bot for free!
+
+https://www.bybit.com/home/en/index.html?affiliate_id=767&group_id=213&group_type=1
+
+You can create can create multiple Bybit accounts with the same email by doing this:
+
+![](https://i.imgur.com/bIUcCGR.png)
+
+
+**You can Register your UID with the BOT here:**
+
+https://forms.gle/qkRYbQUq6FwJcUde9
+
+
 **Video Guide Here:**
 
 https://www.youtube.com/watch?v=QqkamoDe5sc
