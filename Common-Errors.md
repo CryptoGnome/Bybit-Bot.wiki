@@ -13,6 +13,11 @@ Try Setting your timeclock on windows like this:
 ![](https://i.imgur.com/Ss1xLhj.png)
 
 
+You Can also try using different timeserver links that are listed here:
+
+https://tf.nist.gov/tf-cgi/servers.cgi
+
+
 **If that does not work try using this tool:**
 
 http://www.timesynctool.com/
