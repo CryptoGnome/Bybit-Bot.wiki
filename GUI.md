@@ -3,6 +3,8 @@
 
 ## How to run GUI
 
+Update Settings file.
+
 Launch GUI.EXE then access by using link below:
 
 http://localhost:5000/
