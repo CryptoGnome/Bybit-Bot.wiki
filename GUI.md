@@ -1,4 +1,4 @@
-![](https://i.imgur.com/pGZlRLO.png)
+# GUI OFFLINE FOR MAINTENCE
 
 
 ## How to run GUI
