@@ -11,7 +11,7 @@ https://github.com/CryptoGnome/Bybit-Bot/releases
 
 Please use this link to register for a new account following the rest of the instruction below, it helps us to develop and support the bot for free!
 
-https://www.bybit.com/home/en/index.html?affiliate_id=767&group_id=213&group_type=1
+https://www.bybit.com/app/exchange/BTCUSD?affiliate_id=767&language=en&group_id=645&group_type=1
 
 You can create can create multiple Bybit accounts with the same email by doing this:
 
