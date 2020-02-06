@@ -1,11 +1,8 @@
-# GUI OFFLINE FOR MAINTENCE
-
-
 ## How to run GUI
 
-Update Settings file.
-
-Launch GUI.EXE then access by using link below:
+1. Update Settings file.
+2. Launch crawler.exe 
+3. Launch gui.exe then access by using link below:
 
 http://localhost:5000/
 
