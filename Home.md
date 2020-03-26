@@ -12,7 +12,7 @@ https://github.com/CryptoGnome/Bybit-Bot/releases
 
 **Licence Keys:**
 
-https://www.bybit.com/app/exchange/BTCUSD?affiliate_id=767&language=en&group_id=645&group_type=1
+[Create New Bybit Account Here](https://www.bybit.com/app/register?affiliate_id=767&language=en&group_id=1592&group_type=1)
 
 **You can Register your UID with the BOT here:**
 
