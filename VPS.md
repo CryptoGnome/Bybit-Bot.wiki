@@ -15,5 +15,8 @@ _Please also note that a 2+ GB of RAM Windows VPS is recommended as the bot will
 <p><strong>Virmach VPS: </strong><a rel="noreferrer noopener" href="https://billing.virmach.com/aff.php?aff=3389" target="_blank">https://billing.virmach.com/aff.php?aff=3389</a></p>
 <!-- /wp:paragraph -->
 
+<br>
+
+**Click Image Below for Setup Guide in Video Form**
 [![IMAGE ALT TEXT HERE](https://i.imgur.com/cdJ7c9s.jpg)](https://www.youtube.com/watch?v=QqkamoDe5sc)
 
